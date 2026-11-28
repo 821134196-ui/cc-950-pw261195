@@ -1,0 +1,16 @@
+{
+  "tables": {
+    "users": {
+      "fields": {
+        "5": {
+          "name": "email",
+          "status": "dropped"
+        },
+        "9": {
+          "name": "email",
+          "status": "live"
+        }
+      }
+    }
+  }
+}

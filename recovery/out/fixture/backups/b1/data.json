@@ -1,0 +1,14 @@
+{
+  "tables": {
+    "users": {
+      "rows": {
+        "u1": {
+          "5": "alice@old.com"
+        },
+        "u2": {
+          "5": "bob@old.com"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{"lsn": 1, "type": "ddl", "op": "add_column", "table": "users", "field": 5, "name": "email"}
+{"lsn": 2, "type": "begin", "txid": 1}
+{"lsn": 3, "type": "write", "txid": 1, "table": "users", "row": "u1", "field": 5, "value": "alice@old.com"}
+{"lsn": 4, "type": "write", "txid": 1, "table": "users", "row": "u2", "field": 5, "value": "bob@old.com"}
+{"lsn": 5, "type": "commit", "txid": 1}
+{"lsn": 6, "type": "begin", "txid": 2}
+{"lsn": 7, "type": "write", "txid": 2, "table": "users", "row": "u3", "field": 5, "value": "carol@old.com"}
+{"lsn": 8, "type": "ddl", "op": "drop_column", "table": "users", "field": 5}
+{"lsn": 9, "type": "ddl", "op": "add_column", "table": "users", "field": 9, "name": "email"}
+{"lsn": 10, "type": "begin", "txid": 3}
+{"lsn": 11, "type": "write", "txid": 3, "table": "users", "row": "u4", "field": 9, "value": "dave@new.com"}
+{"lsn": 12, "type": "commit", "txid": 3}
+{"lsn": 13, "type": "commit", "txid": 2}
+{"lsn": 14, "type": "begin", "txid": 4}
+{"lsn": 15, "type": "write", "txid": 4, "table": "users", "row": "u4", "field": 9, "value": "dave@newer.com"}
+{"lsn": 16, "type": "commit", "txid": 4}
+{"lsn": 17, "type": "begin", "txid": 5}
+{"lsn": 18, "type": "write", "txid": 5, "table": "users", "row": "u5", "field": 9, "value": "eve@new.com"}
+{"lsn": 19, "type": "abort", "txid": 5}

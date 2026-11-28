@@ -1,0 +1,16 @@
+{
+  "tables": {
+    "users": {
+      "rows": {
+        "u1": {},
+        "u2": {},
+        "u3": {
+          "9": "carol@old.com"
+        },
+        "u4": {
+          "9": "dave@newer.com"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "backup": "/workspace/recovery/out/fixture/backups/b1",
+  "last_lsn": 10,
+  "pending": {
+    "2": [
+      {
+        "field": 5,
+        "row": "u3",
+        "table": "users",
+        "value": "carol@old.com"
+      }
+    ],
+    "3": []
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "backup": "/workspace/recovery/out/fixture/backups/b2",
+  "last_lsn": 19,
+  "pending": {}
+}
